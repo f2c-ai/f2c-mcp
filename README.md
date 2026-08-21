@@ -1,6 +1,6 @@
 # F2C MCP Server 
 ![MCP Server](https://badge.mcpx.dev?type=server 'MCP Server')
-[![smithery badge](https://smithery.ai/badge/@f2c-ai/f2c-mcp)](https://smithery.ai/server/@f2c-ai/f2c-mcp)
+[![Listed on Skillselion](https://skillselion.com/badge/mcp/tool/io.github.f2c-ai/f2c-mcp.svg)](https://skillselion.com/mcp/tool/io.github.f2c-ai/f2c-mcp)
 [![npm version][npm-version-src]][npm-version-href]
 [![npm downloads][npm-downloads-src]][npm-downloads-href]
 [![github][github-src]][github-href]
